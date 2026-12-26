@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThaljCool | ثلج كول — HVAC &amp; AC Services in Saudi Arabia</title>
+  <meta name="description" content="ThaljCool (ثلج كول) provides fast AC installation, repair, deep jet cleaning, central ducted AC, and commercial VRF maintenance across Saudi Arabia. Book on WhatsApp: 0567009846." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="ThaljCool Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/>
+            <path d="m10 4 2 2 2-2M10 20l2-2 2 2M4 10l2 2-2 2M20 10l-2 2 2 2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ThaljCool</span>
+          <span class="brand-sub" data-i18n="brandSub">HVAC · Saudi Arabia</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#brands" data-i18n="navBrands">Brands</a>
+        <a href="#calculator" data-i18n="navCalc">AC Calculator</a>
+        <a href="#plans" data-i18n="navPlans">Maintenance Plans</a>
+        <a href="#booking" data-i18n="navContact">Book Now</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggleBtn" aria-label="Switch language">العربية</button>
+        <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm nav-cta-desktop" id="navWaBtn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.59 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.02-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.84-9.92 9.84Zm5.42-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+          </svg>
+          <span data-i18n="navWhatsapp">WhatsApp Us</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#ac-types" data-i18n="navAcTypes">AC Types</a>
+      <a href="#brands" data-i18n="navBrands">Brands</a>
+      <a href="#calculator" data-i18n="navCalc">AC Calculator</a>
+      <a href="#plans" data-i18n="navPlans">Maintenance Plans</a>
+      <a href="#booking" data-i18n="navContact">Book Now</a>
+    </nav>
+    <div style="display:flex; gap:0.75rem;">
+      <button type="button" class="btn btn-outline-dark btn-sm" id="langToggleMobile" style="flex:0 0 auto;">العربية</button>
+      <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" style="flex:1;" data-i18n="navWhatsapp">WhatsApp Us</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <img src="images/hero.jpg" alt="Modern luxury Saudi Arabian living room cooled by concealed ducted air conditioning" class="hero-bg" />
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-kicker" data-i18n="heroKicker">Saudi Arabia Cooling Specialists</p>
+          <h1 class="hero-title" data-i18n="heroTitle">Built for Peak Saudi Summer Heat.</h1>
+          <p class="hero-description" data-i18n="heroDesc">
+            Fast AC installation, emergency repairs, high-pressure jet cleaning, and commercial VRF solutions across Saudi Arabia — direct booking via WhatsApp.
+          </p>
+          <div class="hero-cta-group">
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg" id="heroWaBtn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.59 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.02-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.84-9.92 9.84Z"/>
+              </svg>
+              <span data-i18n="heroBtnWhatsapp">Book on WhatsApp · 0567009846</span>
+            </a>
+            <a href="#calculator" class="btn btn-outline-light btn-lg" data-i18n="heroBtnCalc">Estimate AC Size</a>
+          </div>
+          <div class="hero-number-note">
+            <span>Direct Hotline / Call:</span>
+            <a href="tel:+966567009846" style="color:#ffffff; font-weight:700; text-decoration:underline;">+966 56 700 9846</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Metrics Strip -->
+    <section class="trust-strip" aria-label="Key Service Commitments">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <span class="trust-value" data-i18n="trust1Val">Same Day</span>
+            <span class="trust-label" data-i18n="trust1Lbl">Fast Technician Dispatch</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-value" data-i18n="trust2Val">T3 Ready</span>
+            <span class="trust-label" data-i18n="trust2Lbl">Engineered for 50°C+ Heat</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-value" data-i18n="trust3Val">90-Day</span>
+            <span class="trust-label" data-i18n="trust3Lbl">Service &amp; Parts Warranty</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-value" data-i18n="trust4Val">24 / 7</span>
+            <span class="trust-label" data-i18n="trust4Lbl">WhatsApp Booking Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="servicesEyebrow">What We Do</span>
+          <h2 class="section-title" data-i18n="servicesTitle">Complete HVAC Care for Homes &amp; Businesses</h2>
+          <p class="section-subtitle" data-i18n="servicesSubtitle">
+            From a single bedroom split unit to full commercial rooftop VRF installations, ThaljCool delivers reliable cooling with honest pricing.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="5" width="20" height="8" rx="2"/>
+                  <path d="M6 17c0 1.5-1 2.5-1 2.5M12 17v3M18 17c0 1.5 1 2.5 1 2.5M6 9h.01M10 9h8"/>
+                </svg>
+              </div>
+              <h3 data-i18n="s1Title">Split &amp; Inverter Installation</h3>
+              <p data-i18n="s1Desc">Precision mounting, vacuuming, copper piping, and electrical setup for all major inverter and split AC brands.</p>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="service-link" data-wa-service="Split & Inverter AC Installation" data-wa-service-ar="تركيب مكيفات سبليت وإنفرتر">
+              <span data-i18n="askWhatsapp">Request on WhatsApp</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <h3 data-i18n="s2Title">AC Repair &amp; Fault Diagnostics</h3>
+              <p data-i18n="s2Desc">Rapid troubleshooting for weak cooling, compressor faults, PCB issues, capacitor replacements, and refrigerant leaks.</p>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="service-link" data-wa-service="AC Repair & Fault Diagnostics" data-wa-service-ar="إصلاح الأعطال وتشخيصها">
+              <span data-i18n="askWhatsapp">Request on WhatsApp</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                </svg>
+              </div>
+              <h3 data-i18n="s3Title">Deep Jet Wash &amp; Cleaning</h3>
+              <p data-i18n="s3Desc">Mess-free protective bag wash for indoor coils, blowers, drain lines, and outdoor condenser rinsing to cut electricity bills.</p>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="service-link" data-wa-service="Deep Jet Wash & AC Cleaning" data-wa-service-ar="غسيل وتنظيف المكيفات بالضغط العالي">
+              <span data-i18n="askWhatsapp">Request on WhatsApp</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 7h18M3 12h18M3 17h12"/>
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                </svg>
+              </div>
+              <h3 data-i18n="s4Title">Central &amp; Concealed Ducted AC</h3>
+              <p data-i18n="s4Desc">Duct fabrication, airflow balancing, thermostat upgrades, and diffuser cleaning for modern Saudi villas and apartments.</p>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="service-link" data-wa-service="Central & Concealed Ducted AC" data-wa-service-ar="تكييف مركزي ومخفي (دكت)">
+              <span data-i18n="askWhatsapp">Request on WhatsApp</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="18" rx="1"/>
+                  <rect x="14" y="8" width="7" height="13" rx="1"/>
+                  <path d="M6 7h1M6 11h1M6 15h1M17 12h1M17 16h1"/>
+                </svg>
+              </div>
+              <h3 data-i18n="s5Title">Commercial VRF &amp; Rooftop Units</h3>
+              <p data-i18n="s5Desc">Scheduled maintenance and engineering support for offices, retail showrooms, mosques, warehouses, and restaurants.</p>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="service-link" data-wa-service="Commercial VRF & Rooftop Units" data-wa-service-ar="أنظمة VRF والمكيفات التجارية">
+              <span data-i18n="askWhatsapp">Request on WhatsApp</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+              </div>
+              <h3 data-i18n="s6Title">Annual Maintenance Contracts</h3>
+              <p data-i18n="s6Desc">Preventive seasonal tune-ups before peak summer starts, priority emergency call-outs, and discounted spare parts.</p>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="service-link" data-wa-service="Annual Maintenance Contract (AMC)" data-wa-service-ar="عقود الصيانة السنوية">
+              <span data-i18n="askWhatsapp">Request on WhatsApp</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- All AC Unit Types & Core Works -->
+    <section class="section" id="ac-types">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow" data-i18n="typesEyebrow">Every Unit Type</span>
+          <h2 class="section-title" data-i18n="typesTitle">AC Systems &amp; Complete Works We Handle</h2>
+          <p class="section-subtitle" data-i18n="typesSubtitle">
+            Whether home, villa, mosque, or commercial building — we handle every AC type and every technical job from copper piping to shifting.
+          </p>
+        </div>
+
+        <div class="ac-types-grid">
+          <article class="ac-type-card">
+            <span class="ac-type-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="10" width="28" height="16" rx="2"/>
+                <path d="M12 10v16M20 15h8M20 19h8M20 23h5M8 26v2M28 26v2"/>
+                <circle cx="8" cy="18" r="2"/>
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="t1Title">Package Units</h3>
+              <p data-i18n="t1Desc">Rooftop &amp; central package AC servicing, belts, compressors, and wash.</p>
+            </div>
+          </article>
+
+          <article class="ac-type-card">
+            <span class="ac-type-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="10" width="30" height="12" rx="3"/>
+                <path d="M7 18h22M10 14h4M24 25c0 2-1.5 3-1.5 3M18 25v4M12 25c0 2 1.5 3 1.5 3"/>
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="t2Title">Mini Split AC</h3>
+              <p data-i18n="t2Desc">Wall-mounted inverter &amp; non-inverter split installation, wash, and repair.</p>
+            </div>
+          </article>
+
+          <article class="ac-type-card">
+            <span class="ac-type-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="8" width="30" height="9" rx="1.5"/>
+                <path d="M7 17v10M29 17v10M11 23h14M13 12.5h10M7 27h22"/>
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="t3Title">Duct Split (Concealed)</h3>
+              <p data-i18n="t3Desc">Ceiling duct split piping, balancing, thermostat repair, and grille cleaning.</p>
+            </div>
+          </article>
+
+          <article class="ac-type-card">
+            <span class="ac-type-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="6" width="24" height="24" rx="3"/>
+                <rect x="12" y="12" width="12" height="12" rx="1.5"/>
+                <path d="M10 9h16M10 27h16M9 10v16M27 10v16"/>
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="t4Title">Cassette AC</h3>
+              <p data-i18n="t4Desc">4-way ceiling cassette pump cleaning, leak repair, and maintenance.</p>
+            </div>
+          </article>
+
+          <article class="ac-type-card">
+            <span class="ac-type-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="11" y="4" width="14" height="28" rx="2"/>
+                <path d="M14 9h8M14 13h8M14 25h8M15 19h6"/>
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="t5Title">Floor Standing (Dolabi)</h3>
+              <p data-i18n="t5Desc">Heavy-duty tower / dolabi AC for majlis, halls, and mosques.</p>
+            </div>
+          </article>
+
+          <article class="ac-type-card">
+            <span class="ac-type-icon" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="8" width="28" height="20" rx="2"/>
+                <path d="M21 8v20M8 13h9M8 17h9M8 21h9M25 14v.01M25 18v.01M25 22v.01"/>
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="t6Title">Window AC</h3>
+              <p data-i18n="t6Desc">Fast pull-out washing, compressor &amp; thermostat repair, and shifting.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="works-strip" aria-label="All HVAC Works We Do">
+          <p class="works-strip-header" data-i18n="worksHeader">All Works We Do For Every AC Type</p>
+          <div class="works-list">
+            <div class="work-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 17h6a2 2 0 0 0 2-2V9a2 2 0 0 1 2-2h6M4 13h4v4M20 7l-2-2m2 2-2 2"/>
+              </svg>
+              <span data-i18n="wPiping">Copper Piping</span>
+            </div>
+            <div class="work-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+              <span data-i18n="wMaint">Maintenance</span>
+            </div>
+            <div class="work-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/>
+              </svg>
+              <span data-i18n="wClean">Deep Cleaning</span>
+            </div>
+            <div class="work-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+              </svg>
+              <span data-i18n="wWash">Jet Wash</span>
+            </div>
+            <div class="work-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 2l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 22l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3"/>
+              </svg>
+              <span data-i18n="wTransfer">AC Transfer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Saudi Arabia AC Brands We Service (Logos + Names) -->
+    <section class="section section-alt" id="brands">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow" data-i18n="brandsEyebrow">All Major Brands</span>
+          <h2 class="section-title" data-i18n="brandsTitle">AC Brands We Service &amp; Repair in Saudi Arabia</h2>
+          <p class="section-subtitle" data-i18n="brandsSubtitle">
+            Tap any brand below to book piping, cleaning, washing, transfer, repair, or maintenance directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="brands-grid">
+          <!-- 1. YORK -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="YORK" data-wa-brand-ar="يورك (YORK)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="9" width="32" height="32" rx="6" fill="#004B87"/>
+                <path d="M13 17l7 9 7-9M20 26v9" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <text x="46" y="34" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900" letter-spacing="1.5" fill="#004B87">YORK</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bYork">York</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 2. Carrier -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Carrier" data-wa-brand-ar="كاريير (Carrier)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="80" cy="25" rx="70" ry="20" fill="#003B8E"/>
+                <text x="80" y="32" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-style="italic" font-weight="700" fill="#ffffff">Carrier</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bCarrier">Carrier</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 3. TRANE -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Trane" data-wa-brand-ar="ترين (Trane)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="25" r="14" fill="none" stroke="#E31837" stroke-width="3.5"/>
+                <path d="M16 25h16M24 17l5 8-5 8" stroke="#E31837" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <text x="46" y="33" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="1" fill="#E31837">TRANE</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bTrane">Trane</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 4. Fuji / Fujitsu -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Fuji / Fujitsu" data-wa-brand-ar="فوجي / فوجيتسو (Fuji)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <path d="M58 14c3-5 11-5 14 0M72 14c3-5 11-5 14 0" stroke="#D91920" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+                <text x="80" y="36" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="900" letter-spacing="2" fill="#D91920">FUJI</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bFuji">Fuji / Fujitsu</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 5. LG -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="LG" data-wa-brand-ar="إل جي (LG)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="56" cy="25" r="19" fill="#A50034"/>
+                <path d="M56 12a13 13 0 1 0 13 13h-9M56 18v12h6" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+                <circle cx="50" cy="20" r="1.8" fill="#ffffff"/>
+                <text x="86" y="35" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#4A4A4A">LG</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bLG">LG</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 6. Samsung -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Samsung" data-wa-brand-ar="سامسونج (Samsung)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="80" cy="25" rx="72" ry="18" transform="rotate(-5 80 25)" fill="#1428A0"/>
+                <text x="80" y="31" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="900" letter-spacing="1.5" fill="#ffffff">SAMSUNG</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bSamsung">Samsung</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 7. Mitsubishi -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Mitsubishi Electric" data-wa-brand-ar="ميتسوبيشي (Mitsubishi)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <g fill="#E60012">
+                  <polygon points="26,6 32,17 26,27 20,17"/>
+                  <polygon points="26,27 38,27 44,37 32,37"/>
+                  <polygon points="26,27 14,27 8,37 20,37"/>
+                </g>
+                <text x="50" y="25" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="900" letter-spacing="0.4" fill="#1F2937">MITSUBISHI</text>
+                <text x="50" y="38" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2" fill="#E60012">ELECTRIC</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bMitsubishi">Mitsubishi</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 8. Daikin -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Daikin" data-wa-brand-ar="دايكن (Daikin)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="10,12 42,12 10,38" fill="#0097E0"/>
+                <polygon points="42,12 42,38 10,38" fill="#006EB8"/>
+                <text x="50" y="33" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="900" letter-spacing="1" fill="#006EB8">DAIKIN</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bDaikin">Daikin</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 9. GREE -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Gree" data-wa-brand-ar="جري (Gree)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <text x="80" y="33" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="900" letter-spacing="2.5" fill="#005BAC">GREE</text>
+                <path d="M40 39c25 6 55 6 80 0" stroke="#00A0E9" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bGree">Gree</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 10. Zamil -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Zamil AC" data-wa-brand-ar="الزامل (Zamil)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="11" width="28" height="28" rx="4" fill="#005596"/>
+                <path d="M16 19h16l-16 12h16" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <text x="48" y="33" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" letter-spacing="1" fill="#005596">Zamil</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bZamil">Zamil</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 11. O GENERAL -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="O General" data-wa-brand-ar="أو جنرال (O General)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="11" width="148" height="28" rx="4" fill="#C8102E"/>
+                <text x="80" y="31" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18.5" font-weight="900" letter-spacing="1.2" fill="#ffffff">O GENERAL</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bOGeneral">O General</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 12. Midea -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Midea" data-wa-brand-ar="ميديا (Midea)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 33c10-16 20-16 26 0" stroke="#009FE3" stroke-width="4" stroke-linecap="round" fill="none"/>
+                <text x="58" y="33" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" fill="#009FE3">Midea</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bMidea">Midea</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 13. TOSHIBA -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Toshiba" data-wa-brand-ar="توشيبا (Toshiba)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <text x="80" y="33" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="2" fill="#E60012">TOSHIBA</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bToshiba">Toshiba</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 14. Haier -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Haier" data-wa-brand-ar="هاير (Haier)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <text x="80" y="35" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="900" fill="#005AAA">Haier</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bHaier">Haier</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 15. TCL -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="TCL" data-wa-brand-ar="تي سي إل (TCL)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <rect x="42" y="8" width="76" height="34" rx="5" fill="#E31837"/>
+                <text x="80" y="33" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="2" fill="#ffffff">TCL</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bTCL">TCL</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+
+          <!-- 16. Rheem -->
+          <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="brand-card" data-wa-brand="Rheem" data-wa-brand-ar="رييم (Rheem)">
+            <span class="brand-logo-box" aria-hidden="true">
+              <svg viewBox="0 0 160 50" xmlns="http://www.w3.org/2000/svg">
+                <rect x="18" y="9" width="124" height="32" rx="16" fill="#C8102E"/>
+                <text x="80" y="32" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#ffffff">Rheem</text>
+              </svg>
+            </span>
+            <span class="brand-card-name" data-i18n="bRheem">Rheem</span>
+            <span class="brand-card-cta" data-i18n="brandCta">Book Service →</span>
+          </a>
+        </div>
+
+        <p class="brands-note" data-i18n="brandsNote">
+          We also service Basic, Nikai, Hitachi, Panasonic, SKM, Classic, Hisense &amp; more. All brand names and logos belong to their respective owners; ThaljCool is an independent HVAC service provider.
+        </p>
+      </div>
+    </section>
+
+    <!-- Residential Showcase -->
+    <section class="section">
+      <div class="container">
+        <div class="split-grid">
+          <div class="split-media">
+            <img src="images/service.jpg" alt="Professional ThaljCool HVAC technician servicing a wall-mounted inverter split AC unit with a digital manifold gauge" />
+          </div>
+          <div>
+            <span class="eyebrow" data-i18n="resEyebrow">Residential Comfort</span>
+            <h2 class="section-title" data-i18n="resTitle">Spotless Work Inside Your Home</h2>
+            <p class="section-subtitle" data-i18n="resDesc">
+              Our uniformed technicians protect your walls and furniture with clean drop cloths and pressure-wash covers while restoring factory-level cooling performance.
+            </p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m20 6-11 11-5-5"/></svg></span>
+                <span data-i18n="resF1">Digital manifold pressure checks for exact R410A &amp; R32 gas levels</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m20 6-11 11-5-5"/></svg></span>
+                <span data-i18n="resF2">Zero-mess indoor coil jet washing inside apartments and villas</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m20 6-11 11-5-5"/></svg></span>
+                <span data-i18n="resF3">Upfront written quote on WhatsApp before any repair starts</span>
+              </li>
+            </ul>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-wa-service="Residential Home AC Visit" data-wa-service-ar="زيارة صيانة تكييف منزلية" data-i18n="resCta">Schedule Home Visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Commercial Showcase -->
+    <section class="section section-warm">
+      <div class="container">
+        <div class="split-grid reverse">
+          <div class="split-media">
+            <img src="images/commercial.jpg" alt="Modern commercial VRF rooftop air conditioning units in Saudi Arabia skyline" />
+          </div>
+          <div>
+            <span class="eyebrow" data-i18n="comEyebrow">Commercial &amp; Industrial</span>
+            <h2 class="section-title" data-i18n="comTitle">Reliable Cooling for Saudi Workspaces</h2>
+            <p class="section-subtitle" data-i18n="comDesc">
+              Downtime in July costs customers and revenue. We maintain multi-unit rooftop condensers, package units, and VRF systems so your building stays cool all summer.
+            </p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m20 6-11 11-5-5"/></svg></span>
+                <span data-i18n="comF1">Flexible after-hours servicing for offices, shops, and mosques</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m20 6-11 11-5-5"/></svg></span>
+                <span data-i18n="comF2">Dedicated AMC inspection logs and compressor health reports</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m20 6-11 11-5-5"/></svg></span>
+                <span data-i18n="comF3">Priority rapid response for urgent commercial cooling outages</span>
+              </li>
+            </ul>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-cerulean" data-wa-service="Commercial HVAC Site Inspection" data-wa-service-ar="معاينة موقع تكييف تجاري" data-i18n="comCta">Request Site Inspection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive AC Size Calculator -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow" data-i18n="calcEyebrow">Free Sizing Tool</span>
+          <h2 class="section-title" data-i18n="calcTitle">AC Capacity Calculator for Saudi Climate</h2>
+          <p class="section-subtitle" data-i18n="calcSubtitle">
+            Standard online calculators underestimate Gulf summers. Use our T3-calibrated tool to estimate the right BTU and tonnage before buying or upgrading.
+          </p>
+        </div>
+
+        <div class="calculator-layout">
+          <div class="calc-controls">
+            <div class="field-group">
+              <label for="calcLength" class="field-label">
+                <span data-i18n="calcLen">Room Length (meters)</span>
+                <span class="field-value" id="calcLengthVal">5 m</span>
+              </label>
+              <input type="range" id="calcLength" class="range-slider" min="2.5" max="14" step="0.5" value="5" />
+            </div>
+
+            <div class="field-group">
+              <label for="calcWidth" class="field-label">
+                <span data-i18n="calcWid">Room Width (meters)</span>
+                <span class="field-value" id="calcWidthVal">4 m</span>
+              </label>
+              <input type="range" id="calcWidth" class="range-slider" min="2.5" max="12" step="0.5" value="4" />
+            </div>
+
+            <div class="form-row">
+              <div class="field-group">
+                <label for="calcRoomType" class="field-label" data-i18n="calcType">Room Type</label>
+                <select id="calcRoomType" class="select">
+                  <option value="bedroom" data-i18n="optBedroom">Bedroom / Living Room</option>
+                  <option value="majlis" data-i18n="optMajlis">Large Majlis / Dining Hall</option>
+                  <option value="kitchen" data-i18n="optKitchen">Kitchen / High Heat Room</option>
+                  <option value="office" data-i18n="optOffice">Office / Retail Shop</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="calcExposure" class="field-label" data-i18n="calcSun">Floor / Sun Exposure</label>
+                <select id="calcExposure" class="select">
+                  <option value="shaded" data-i18n="optShaded">Ground Floor / Shaded</option>
+                  <option value="middle" selected data-i18n="optMiddle">Middle Floor / Moderate Sun</option>
+                  <option value="top" data-i18n="optTop">Top Floor / Direct Afternoon Sun</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-result">
+            <div>
+              <p class="calc-result-label" data-i18n="calcResultLabel">Recommended Cooling Capacity</p>
+              <div class="calc-btu">
+                <span id="calcBtuOut">24,000</span>
+                <span class="calc-unit" id="calcBtuUnit">BTU/hr</span>
+              </div>
+              <p class="calc-tons" id="calcTonsOut">≈ 2 Tons</p>
+            </div>
+
+            <div class="calc-divider"></div>
+
+            <div class="calc-meta">
+              <div class="calc-meta-item">
+                <strong data-i18n="calcAreaLbl">Floor Area</strong>
+                <span id="calcAreaOut">20.0 m²</span>
+              </div>
+              <div class="calc-meta-item">
+                <strong data-i18n="calcUnitLbl">Suggested Setup</strong>
+                <span id="calcSetupOut">1 × 24k BTU Split AC</span>
+              </div>
+            </div>
+
+            <p class="calc-recommendation" id="calcRecText"></p>
+
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block" id="calcWaBtn" data-i18n="calcBtn">
+              Send This Size to WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Annual Maintenance Plans -->
+    <section class="section section-alt" id="plans">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow" data-i18n="plansEyebrow">Annual Maintenance</span>
+          <h2 class="section-title" data-i18n="plansTitle">Stay Ahead of the Summer Rush</h2>
+          <p class="section-subtitle" data-i18n="plansSubtitle">
+            Prevent costly compressor failures and high electricity bills with scheduled preventive maintenance plans.
+          </p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card">
+            <div>
+              <p class="plan-tier" data-i18n="p1Tier">Apartments</p>
+              <h3 class="plan-name" data-i18n="p1Name">Residential Care</h3>
+              <p class="plan-desc" data-i18n="p1Desc">Ideal for apartments with up to 5 split or window AC units.</p>
+              <ul class="plan-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p1F1">2 full jet-wash services per year</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p1F2">Filter, coil &amp; drain-line flush</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p1F3">Electrical &amp; capacitor safety check</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p1F4">Priority WhatsApp scheduling</span></li>
+              </ul>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-block" data-wa-service="Residential Care AMC Plan" data-wa-service-ar="باقة العناية المنزلية السنوية" data-i18n="planBtn">Inquire on WhatsApp</a>
+          </article>
+
+          <article class="plan-card featured">
+            <div>
+              <p class="plan-tier" data-i18n="p2Tier">Most Popular</p>
+              <h3 class="plan-name" data-i18n="p2Name">Villa Complete</h3>
+              <p class="plan-desc" data-i18n="p2Desc">Designed for family villas running split and concealed ducted systems.</p>
+              <ul class="plan-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p2F1">3 preventive tune-ups per year</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p2F2">Pre-summer outdoor condenser deep wash</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p2F3">Refrigerant pressure &amp; leak inspection</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p2F4">15% discount on spare parts</span></li>
+              </ul>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block" data-wa-service="Villa Complete AMC Plan" data-wa-service-ar="باقة الفيلا المتكاملة" data-i18n="planBtn">Inquire on WhatsApp</a>
+          </article>
+
+          <article class="plan-card">
+            <div>
+              <p class="plan-tier" data-i18n="p3Tier">Business</p>
+              <h3 class="plan-name" data-i18n="p3Name">Commercial AMC</h3>
+              <p class="plan-desc" data-i18n="p3Desc">Tailored contracts for offices, showrooms, mosques, and restaurants.</p>
+              <ul class="plan-list">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p3F1">Quarterly or monthly visit schedule</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p3F2">VRF, package &amp; central duct coverage</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p3F3">Same-day emergency breakdown priority</span></li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m20 6-11 11-5-5"/></svg><span data-i18n="p3F4">Asset health reports &amp; VAT invoicing</span></li>
+              </ul>
+            </div>
+            <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-block" data-wa-service="Commercial AMC Contract" data-wa-service-ar="عقود الصيانة التجارية السنوية" data-i18n="planBtn">Inquire on WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage Band -->
+    <section class="section section-navy" id="coverage">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="covEyebrow">Service Areas</span>
+          <h2 class="section-title" data-i18n="covTitle">Serving Major Cities Across Saudi Arabia</h2>
+          <p class="section-subtitle" data-i18n="covSubtitle">
+            Message us on WhatsApp with your district and location pin to confirm same-day technician availability in your area.
+          </p>
+        </div>
+
+        <div class="cities-list">
+          <div class="city-item"><span class="city-name" data-i18n="c1">Riyadh</span><span class="city-region" data-i18n="c1r">Central Province</span></div>
+          <div class="city-item"><span class="city-name" data-i18n="c2">Jeddah</span><span class="city-region" data-i18n="c2r">Western Province</span></div>
+          <div class="city-item"><span class="city-name" data-i18n="c3">Dammam</span><span class="city-region" data-i18n="c3r">Eastern Province</span></div>
+          <div class="city-item"><span class="city-name" data-i18n="c4">Al Khobar</span><span class="city-region" data-i18n="c4r">Eastern Province</span></div>
+          <div class="city-item"><span class="city-name" data-i18n="c5">Makkah</span><span class="city-region" data-i18n="c5r">Western Province</span></div>
+          <div class="city-item"><span class="city-name" data-i18n="c6">Madinah</span><span class="city-region" data-i18n="c6r">Western Province</span></div>
+          <div class="city-item"><span class="city-name" data-i18n="c7">Jubail</span><span class="city-region" data-i18n="c7r">Eastern Province</span></div>
+          <div class="city-item"><span class="city-name" data-i18n="c8">Taif &amp; Abha</span><span class="city-region" data-i18n="c8r">Highland Regions</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct WhatsApp Booking Form -->
+    <section class="section section-alt" id="booking">
+      <div class="container">
+        <div class="booking-grid">
+          <div>
+            <span class="eyebrow" data-i18n="bookEyebrow">Fast Booking</span>
+            <h2 class="section-title" data-i18n="bookTitle">Book Your AC Service on WhatsApp</h2>
+            <p class="section-subtitle" data-i18n="bookSubtitle">
+              Fill out the quick form below — your details will open directly in WhatsApp so you can send your booking and location pin in one tap.
+            </p>
+
+            <div class="contact-card-stack">
+              <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="contact-method">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.59 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41Z"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="contactWaTitle">Direct WhatsApp</strong>
+                  <span>0567009846 (+966 56 700 9846)</span>
+                </div>
+              </a>
+
+              <a href="tel:+966567009846" class="contact-method">
+                <span class="contact-method-icon blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="contactCallTitle">Phone Call</strong>
+                  <span>0567009846</span>
+                </div>
+              </a>
+
+              <div class="contact-method">
+                <span class="contact-method-icon blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong data-i18n="contactHoursTitle">Working Hours</strong>
+                  <span style="font-size:0.96rem; direction:inherit;" data-i18n="contactHoursVal">Sat – Fri · 8:00 AM – 11:00 PM (Emergency 24/7)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form-card">
+            <form class="booking-form" id="bookingForm">
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="bookName" class="field-label" data-i18n="fName">Your Name</label>
+                  <input type="text" id="bookName" class="input" data-i18n-placeholder="fNamePh" placeholder="e.g., Abdullah Al-Harbi" required />
+                </div>
+
+                <div class="field-group">
+                  <label for="bookCity" class="field-label" data-i18n="fCity">City</label>
+                  <select id="bookCity" class="select">
+                    <option value="Riyadh">Riyadh / الرياض</option>
+                    <option value="Jeddah">Jeddah / جدة</option>
+                    <option value="Dammam">Dammam / الدمام</option>
+                    <option value="Al Khobar">Al Khobar / الخبر</option>
+                    <option value="Makkah">Makkah / مكة المكرمة</option>
+                    <option value="Madinah">Madinah / المدينة المنورة</option>
+                    <option value="Jubail">Jubail / الجبيل</option>
+                    <option value="Taif">Taif / الطائف</option>
+                    <option value="Abha">Abha / أبها</option>
+                    <option value="Other Saudi City">Other / مدينة أخرى</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="bookService" class="field-label" data-i18n="fService">Service Needed</label>
+                  <select id="bookService" class="select">
+                    <option value="AC Repair / Maintenance">AC Repair / Maintenance</option>
+                    <option value="Deep Jet Wash & Cleaning">Deep Jet Wash &amp; Cleaning</option>
+                    <option value="Copper Piping & Gas Line">Copper Piping &amp; Gas Line</option>
+                    <option value="AC Transfer / Shifting & Re-installation">AC Transfer / Shifting &amp; Re-installation</option>
+                    <option value="New AC Installation">New AC Installation</option>
+                    <option value="Gas Leak Check & Refill">Gas Leak Check &amp; Refill</option>
+                    <option value="Commercial Package / VRF / AMC">Commercial Package / VRF / AMC</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label for="bookAcType" class="field-label" data-i18n="fAcType">AC System Type</label>
+                  <select id="bookAcType" class="select">
+                    <option value="Mini Split AC">Mini Split AC</option>
+                    <option value="Duct Split / Concealed">Duct Split / Concealed</option>
+                    <option value="Package Unit">Package Unit</option>
+                    <option value="Cassette AC">Cassette AC</option>
+                    <option value="Floor Standing (Dolabi)">Floor Standing (Dolabi / دولابي)</option>
+                    <option value="Window AC">Window AC</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="bookUnits" class="field-label" data-i18n="fUnits">Number of Units</label>
+                <input type="number" id="bookUnits" class="input" min="1" max="100" value="1" />
+              </div>
+
+              <div class="field-group">
+                <label for="bookNotes" class="field-label" data-i18n="fNotes">Issue Description / District</label>
+                <textarea id="bookNotes" class="textarea" data-i18n-placeholder="fNotesPh" placeholder="Example: Living room split AC blowing warm air in Al Olaya district..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-whatsapp btn-lg btn-block" id="bookSubmitBtn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.59 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41Z"/>
+                </svg>
+                <span data-i18n="fSubmit">Send Booking via WhatsApp</span>
+              </button>
+
+              <div class="form-feedback" id="bookingFeedback" role="status">
+                <strong data-i18n="feedbackTitle">WhatsApp message ready for 0567009846!</strong>
+                <p data-i18n="feedbackDesc">If WhatsApp did not open automatically, click Open WhatsApp below or copy your formatted booking message.</p>
+                <div class="form-feedback-actions">
+                  <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" id="feedbackOpenWa" data-i18n="btnOpenWa">Open WhatsApp</a>
+                  <button type="button" class="btn btn-outline-dark btn-sm" id="feedbackCopyBtn" data-i18n="btnCopyMsg">Copy Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow" data-i18n="faqEyebrow">Common Questions</span>
+          <h2 class="section-title" data-i18n="faqTitle">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="q1">Why is my AC running but not cooling well in peak summer?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><div class="faq-answer-inner" data-i18n="a1">The most common causes in Saudi Arabia are sand-clogged outdoor condenser coils, dirty indoor filters, low refrigerant from a slow leak, or a failing run capacitor. A proper pressure check and jet wash restores cooling quickly.</div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="q2">How often should AC units be deep cleaned in Saudi Arabia?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><div class="faq-answer-inner" data-i18n="a2">Due to fine dust and sandstorms, wash indoor mesh filters every 3–4 weeks and schedule a full pressure jet wash of indoor coils and outdoor condensers at least twice a year — especially before May.</div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="q3">Do you supply genuine R410A, R32, and R22 refrigerants?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><div class="faq-answer-inner" data-i18n="a3">Yes. We test for leaks before charging gas so you never pay twice for refrigerant that leaks back out, and we use verified digital gauges for exact factory pressure.</div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="q4">How fast can I book a technician?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><div class="faq-answer-inner" data-i18n="a4">Send your city, district, and AC issue on WhatsApp (0567009846). We confirm available same-day or next-morning slots within minutes during operating hours.</div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-i18n="q5">Is there a warranty on repairs and spare parts?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><div class="faq-answer-inner" data-i18n="a5">Yes, all repairs and replaced parts include a 90-day workmanship warranty. Any warranty terms for new equipment installations follow the manufacturer policy.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">ThaljCool</span>
+              <span class="brand-sub" data-i18n="brandSub">HVAC · Saudi Arabia</span>
+            </span>
+          </a>
+          <p class="footer-desc" data-i18n="footerDesc">
+            ThaljCool delivers fast, dependable residential and commercial HVAC installation, cleaning, and repair across Saudi Arabia.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerLinks">Quick Links</h4>
+          <ul>
+            <li><a href="#services" data-i18n="navServices">Services</a></li>
+            <li><a href="#ac-types" data-i18n="navAcTypes">AC Types</a></li>
+            <li><a href="#brands" data-i18n="navBrands">Brands</a></li>
+            <li><a href="#calculator" data-i18n="navCalc">AC Calculator</a></li>
+            <li><a href="#plans" data-i18n="navPlans">Maintenance Plans</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerServices">Services</h4>
+          <ul>
+            <li><a href="#services" data-i18n="s1Title">Split &amp; Inverter Installation</a></li>
+            <li><a href="#services" data-i18n="s2Title">AC Repair &amp; Fault Diagnostics</a></li>
+            <li><a href="#services" data-i18n="s3Title">Deep Jet Wash &amp; Cleaning</a></li>
+            <li><a href="#services" data-i18n="s5Title">Commercial VRF &amp; Rooftop Units</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerContact">Contact</h4>
+          <ul>
+            <li><a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer">WhatsApp: <span class="footer-phone-ltr">0567009846</span></a></li>
+            <li><a href="tel:+966567009846">Call: <span class="footer-phone-ltr">+966 56 700 9846</span></a></li>
+            <li><span>Kingdom of Saudi Arabia</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerRights">© 2026 ThaljCool (ثلج كول). All rights reserved.</span>
+        <span>ThaljCool · <span class="footer-phone-ltr">0567009846</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a href="https://wa.me/966567009846" target="_blank" rel="noopener noreferrer" class="whatsapp-float" id="floatingWaBtn" aria-label="Chat on WhatsApp 0567009846">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .11 5.36.11 11.95c0 2.1.55 4.16 1.59 5.97L0 24l6.25-1.64a11.9 11.9 0 0 0 5.81 1.48h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.41ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.02-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.84-9.92 9.84Z"/>
+    </svg>
+    <span class="whatsapp-float-label" data-i18n="floatLabel">WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
